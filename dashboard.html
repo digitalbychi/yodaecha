@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7d4d59">
+  <title>Dashboard | Yoda &amp; Echa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <header class="dashboard-header"><div><p class="eyebrow">Yoda &amp; Echa</p><h1>Dashboard</h1></div><a class="header-link" href="index.html">Lihat Undanganmu <span aria-hidden="true">&#8594;</span></a></header>
+  <main class="dashboard-main">
+    <section class="stats-row"><div><span>Total Tamu</span><strong id="guestCount">0</strong></div><p>Kelola daftar nama dan bagikan undangan personal dengan mudah.</p></section>
+    <section class="guest-manager panel"><div class="panel-heading"><p class="eyebrow">Fitur sebar undangan</p><h2>Buat link tamu</h2></div>
+      <label for="guestInput">Silahkan Masukan Nama Tamu</label><p class="helper">* Gunakan baris baru untuk memisahkan nama yang akan Anda undang.</p><textarea id="guestInput" rows="6" placeholder="Budi Santoso&#10;Andi Pratama&#10;Keluarga Bapak Joko&#10;Siti Nurhayati"></textarea>
+      <label for="introText">Text Pengantar</label><p class="helper">Gunakan placeholder [nama] agar nama tamu dapat ditampilkan otomatis.</p><textarea id="introText" rows="8"></textarea>
+      <button class="primary-button" id="generateGuests" type="button">Buat Daftar Nama Tamu <span aria-hidden="true">&#8594;</span></button>
+    </section>
+    <section class="guest-list-section"><div class="list-heading"><div><p class="eyebrow">Personal invitations</p><h2>Daftar tamu</h2></div><button class="delete-button" id="deleteGuests" type="button">Hapus Semua Tamu</button></div><div class="guest-table-wrap"><table><thead><tr><th>No</th><th>Nama Tamu</th><th>Link Personal</th><th>Opsi</th></tr></thead><tbody id="guestTableBody"></tbody></table><div class="empty-state" id="emptyState">Belum ada nama tamu. Tambahkan daftar nama di atas.</div></div></section>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="dashboard.js"></script>
+</body>
+</html>
